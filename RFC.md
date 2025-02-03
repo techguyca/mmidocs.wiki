@@ -23,6 +23,8 @@ The RFC process is a great opportunity to get more eyeballs on your proposal bef
 
 The RFC process can also be helpful to encourage discussions about a proposed feature as it is being designed, and incorporate important constraints into the design while it's easier to change, before the design has been fully implemented.
 
+The RFC becomes part of the decision, audit and historical log of the MMI services.
+
 Some changes do not require an RFC:
 
   - Rephrasing, reorganizing or refactoring
