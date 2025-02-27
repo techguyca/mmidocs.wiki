@@ -1,1 +1,1 @@
-Welcome to the mmi wiki!
+Welcome to the mmi wiki! Testing git cli
