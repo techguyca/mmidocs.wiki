@@ -1,4 +1,4 @@
-# Decision Logging.
+# Decision Process
 There are 3 components: Decision Log (DL), Decision Record (DR) and Request For Comment "RFC".
 
 1. The Decision Log is an "index" for the Decisions, all decisions made should have an entry here.
