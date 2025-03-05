@@ -38,6 +38,10 @@ There are 3 components: Decision Log (DL), Decision Record (DR) and Request For 
 ## When to follow this process
 
 You should consider using this process if you intend to make "substantial" changes to any of the MMI Services or its documentation. Some examples that would benefit from an RFC are:
+
+## Hot to follow the process
+![Decision Logging](assets/DecisionLoggingProcess.jpg)
+
 ## Decision Log Entries
 
 | Decision Number | Decision Date | Decision | Description | Made By | Decision Record, RFC, or Additional Details|
