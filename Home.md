@@ -21,9 +21,10 @@ Today's News Online (TNO) is a news aggregation system that takes in news source
 
 ## Table of Contents
 
-- [Get Started](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md)
+- [Home](Home)
 - [Development](Development)
 - [Architecture](Architecture)
+- [Governance](Governance)
 - [Support](Support)
 
 ## Objective
