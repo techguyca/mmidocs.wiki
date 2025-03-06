@@ -1,9 +1,9 @@
 # Governance
 
-- [Decisions Process](Decisions-Process.md)
-- [Decisions Records](Decision-Records.md)
-- [Decision Logging](Decision-Log.md)
-- [Request For Comment (RFCs)](Governanace\RFC.md)
+- [Decisions Process](Decisions-Process)
+- [Decisions Records](Decision-Records)
+- [Decision Logging](Decision-Log)
+- [Request For Comment (RFCs)](Governanace\RFC)
 ## Objective
 
 All things governance here or here.
