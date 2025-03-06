@@ -36,4 +36,4 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 ### Features
 
 [![Features](assets/features.png)](assets/features.png)
-![Features](assets/features.png)]
+#![Features](assets/features.png)]
