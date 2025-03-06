@@ -1,4 +1,4 @@
-# Governannce
+# Governance
 
 - [Decisions Process](Decisions-Process.md)
 - [Decisions Records](Decision-Records.md)
@@ -6,5 +6,5 @@
 - [Request For Comment (RFCs)](Governanace\RFC.md)
 ## Objective
 
-Text regarding Governance
+All things governance here.
 
