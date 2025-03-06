@@ -1,6 +1,6 @@
 # ~~Today's News Online (TNO)~~
 # Media Monitoring Insights
-[](assets/MediaMonitoringInsights.png
+[](assets/MediaMonitoringInsights.png)
 
 ## Table of Contents
 
