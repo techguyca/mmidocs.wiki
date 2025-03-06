@@ -1,7 +1,4 @@
-# MMI Media Monitoring Insights
-
-
-## Governannce
+# Governannce
 
 - [Decisions Process](Decisions-Process.md)
 - [Decisions Records](Decision-Records.md)
