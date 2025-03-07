@@ -17,7 +17,7 @@
   - [Various Services](#various-services)
     - [Charts API](#charts-api)
     - [Content Service](#content-service)
-    - [Indexing Service](#indexing-service)
+    - [Indexing Service](#Indexing-Service "Indexing Service")
     - [Notification Service](#notification-service)
     - [Reporting Service](#reporting-service)
     - [Transcription Service](#transcription-service)
@@ -28,6 +28,7 @@
     - [Quote Extract Service](#quote-extract-service)
     - [FFmpeg Service](#ffmpeg-service)
     - [File Copy Service](#file-copy-service)
+
 
 ## Introduction
 
