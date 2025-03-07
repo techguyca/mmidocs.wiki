@@ -1,7 +1,7 @@
 # Link Test
 
 [Link test to section 2](#section-2)
-[Link test to section 3](LinkTest#section-3)
+[Link test to section 3](#section-3)
 
 ## Section 1
 This should be section 1.
