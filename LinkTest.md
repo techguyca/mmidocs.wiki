@@ -1,7 +1,7 @@
 # Link Test
 
 [Link test to section 2](#section-2)
-[Link test to section 3](#section-3)
+[Link test to section 3](https://github.com/techguyca/mmidocs/wiki/LinkTest#section-3)
 
 
 ## Section 1
