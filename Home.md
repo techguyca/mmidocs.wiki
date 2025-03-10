@@ -1,5 +1,4 @@
-
-[comment]: #(Syntax for Comments that won't get rendered.)
+[comment]: # (Syntax for Comments that won't get rendered.)
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/bcgov/tno/issues)
