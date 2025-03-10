@@ -1,4 +1,6 @@
-[//]: <> (This is also a comment.)
+
+[comment]: # Syntax for Comments that won't get rendered
+
 # ~~Today's News Online (TNO)~~
 # Media Monitoring Insights
 ![](assets/MediaMonitoringInsights.png)
