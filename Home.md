@@ -13,6 +13,21 @@
 # Media Monitoring Insights
 ![](assets/MediaMonitoringInsights.png)
 
+## Table of Contents
+
+- [1. Business Requirements](Business-Requirements)
+- [2. Project Introdcution](Project-Introduction)
+- [3. Getting Started](Getting-started)
+- [4. Architecture](Architecture)
+- [5. Development](Development)
+- [6. Governance](Governance)
+- [7. Contributing](Contributing)
+- [8. FAQ](FAQ)
+- [9. Appendices](Appendices)
+- [10. Source Documentation in Repository](Source-Documentation)
+
+## Overview
+
 GCPE’s primary role is to inform the public about government programs, services, policies, and priorities through traditional communication practices and, increasingly, through direct engagement and online services.
 
 One of GCPE’s featured services to clients is Today’s News Online Media Monitoring. Through this application, GCPE tracks breaking news stories in British Columbia, Canada, and around the world that impact our province.
@@ -34,15 +49,3 @@ The intent of this project is to modernize the TNO platform, redesigning, -re-ar
 ![Features](assets/features.png)
 
 
-## Table of Contents
-
-- [1. Business Requirements](Business-Requirements)
-- [2. Project Introdcution](Project-Introduction)
-- [3. Getting Started](Getting-started)
-- [4. Architecture](Architecture)
-- [5. Development](Development)
-- [6. Governance](Governance)
-- [7. Contributing](Contributing)
-- [8. FAQ](FAQ)
-- [9. Appendices](Appendices)
-- [10. Source Documentation in Repository](Source-Documentation)
