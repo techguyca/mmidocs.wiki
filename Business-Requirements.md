@@ -24,7 +24,7 @@
 |Financial Reports| License payment reporting. Details include: running time by program [hh:mm:ss], source [hh:mm:ss], number of excerpts which exceed ten minutes, total number of CBRA items posted, items which do not meet qualified subject matter and staff time spent on CBRA content broken down by staff person.|
 |Archive/Clean|Enforce licensing agreements for archiving and purging content.|
 
-##Features Infographic
+## Features Infographic
 ![Features](assets/features.png)
 
 ## Client Usage - Recipients
