@@ -17,7 +17,7 @@ Storage of content on file shares, database, and cloud storage. Some content beg
 
 ## Features added in MMI
 
-|---------------|----------|
+|Feature|Description|
 |Devops|Provide tools, automation, and infrastructure to support the solution.|
 
 
