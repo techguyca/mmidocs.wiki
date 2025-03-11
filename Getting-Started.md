@@ -1,6 +1,6 @@
 ## Configuration
 
-[gGetting Started](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md)
+[Getting Started](https://github.com/bcgov/tno/blob/master/docs/DEVELOPMENT.md)
 
 ## Quick Start
 
