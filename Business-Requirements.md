@@ -3,7 +3,8 @@
 ## Features New to MMI
 
 ### Devops
->Provide tools, automation, and infrastructure to support the solution.|
+> Provide tools, automation, and infrastructure to support the solution.
+
 ### Monitoring
 Provide analyticis on all aspects of the solution.
 ### New Client Products
