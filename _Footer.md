@@ -2,6 +2,8 @@
 
 $${\color{red}Red}$$
 
+<a href="#top"  >Back to top</a>
+
 <a href="#top"  >🔼 Back to top</a>
 
 <br><hr>
