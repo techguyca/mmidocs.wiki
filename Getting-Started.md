@@ -4,7 +4,6 @@
 
 ## Quick Start
 
-Test Lazygit
 
 ## API Reference
 

@@ -13,6 +13,8 @@
 # Media Monitoring Insights
 ![](assets/MediaMonitoringInsights.png)
 
+$${\color{red}Red}$$
+
 ## Table of Contents
 
 - [1. Business Requirements](Business-Requirements)
